@@ -1,0 +1,16 @@
+html,body{margin:0;height:100%}
+.demo-bar{position:sticky;top:0;z-index:15;display:flex;align-items:center;gap:12px;box-sizing:border-box;height:40px;padding:0 16px;background:#101828;color:#fff;font:600 13px/20px Inter,"IBM Plex Sans Arabic",system-ui,sans-serif}
+.demo-bar a{color:#BEF264;text-decoration:none;padding:10px 0}
+.demo-bar a:focus-visible{outline:3px solid #60A5FA;outline-offset:-3px}
+.demo-bar b{flex:1;font-weight:700;white-space:nowrap}
+.demo-bar span{color:#D0D5DD;white-space:nowrap}
+.web #app{min-height:calc(100% - 40px)}
+.web #app .w,.web #app .w .wrap{min-height:calc(100vh - 40px)}
+.phone{background:#E4E7EC}
+.phone #app{display:grid;place-items:center;min-height:calc(100% - 40px)}
+.phone #app>.m-app{width:390px!important;height:min(844px,calc(100vh - 72px))!important;border-radius:32px;box-shadow:0 0 0 8px #101828,0 24px 60px rgba(16,24,40,.25)}
+@media(max-width:599px){
+.phone{overflow:hidden}
+.phone #app{display:block}
+.phone #app>.m-app{width:100%!important;height:calc(100vh - 40px)!important;height:calc(100dvh - 40px)!important;border-radius:0;box-shadow:none}
+}
